@@ -1,0 +1,259 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+
+/* =========================
+   GENERAL STYLING
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f8f7fc;
+    color: #25243a;
+    line-height: 1.6;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background: #242344;
+    color: white;
+    padding: 35px 8%;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #c8c6e4;
+    font-size: 14px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    padding: 18px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+
+     position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+nav a {
+    text-decoration: none;
+    color: #55536d;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #8276d9;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+main {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 30px;
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #242344;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   COURSE GRID
+========================= */
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.course-card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #eeedf5;
+    box-shadow: 0 5px 20px rgba(36,35,68,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(36,35,68,0.12);
+}
+
+.course-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.course-card h3 {
+    font-size: 19px;
+    color: #292746;
+    padding: 20px 20px 8px;
+}
+
+.course-card p {
+    font-size: 14px;
+    color: #77758a;
+    padding: 0 20px 18px;
+    min-height: 65px;
+}
+
+.course-card span {
+    display: inline-block;
+    background: #efedff;
+    color: #7163c7;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 7px 14px;
+    border-radius: 20px;
+    margin: 0 20px 22px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #242344;
+    color: #c8c6e4;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+    margin-top: 80px;
+}
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 900px) {
+    .course-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 25px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    main {
+        margin: 35px auto;
+        padding: 0 18px;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    .course-card img {
+        height: 200px;
+    }
+}
+
+
+
+
+
+.course-summary {
+    background: white;
+    padding: 30px;
+    margin-top: 40px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(36,35,68,0.05);
+}
+
+.course-summary ul {
+    padding-left: 25px;
+    color: #77758a;
+}
+
+.course-summary li {
+    padding: 8px 0;
+}
+
+
+
+
+
+
+.study-total {
+    background: #242344;
+    color: white;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 16px;
+}
+
+.study-total h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.study-total p {
+    color: #d5d2ee;
+}
+
+.study-total strong {
+    color: #c5baff;
+    font-size: 22px;
+}
